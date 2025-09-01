@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+:root{
+     --fristbtn-bg: #f97316;
+       --secondbtn-bg: #00ff00;
+}
